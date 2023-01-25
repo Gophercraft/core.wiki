@@ -11,6 +11,7 @@ The base datapack !maps.zip contains bulk map geometry, and is of course much la
 You'll also need a **Content Datapack**. These packs contain creature, item and gameobject templates, spawn positions and scripts.
 
 [Content datapack for Alpha](https://github.com/Gophercraft/datapack-alpha)
+
 [Content datapack for Vanilla](https://github.com/Gophercraft/datapack-vanilla)
 
 You can clone or download these repositories as zips and put them in your world's Datapacks folder.
