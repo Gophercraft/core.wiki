@@ -18,7 +18,11 @@ You'll also need a **Content Datapack**. These packs contain creature, item and 
 
 You can clone or download these repositories as zips and put them in your world's Datapacks folder.
 
-# Pack.txt
+# Text files
+
+Gophercraft makes use of [a minimal text format inspired by JSON](https://github.com/Gophercraft/text).
+
+## Pack.txt
 
 All datapacks contain a Pack.txt, a file which contains basic metadata.
 
@@ -38,3 +42,48 @@ Example:
   }
 }
 ```
+
+## Text Databases
+
+Datapacks can contain a `DB/` folder, which holds your text databases. Imagine a db record structure like this:
+
+```go
+type RecordExample struct {
+  ID uint32
+  Text string
+}
+```
+
+This could be represented in one file (DB/RecordExample.txt):
+
+```c
+{
+  ID 1
+  Text One
+}
+{
+  ID 2
+  Text Two
+}
+```
+
+Alternatively you can split this file into two files with arbitrary names, just by placing them in a folder with the appropriate record name:
+
+(DB/RecordExample/One.txt)
+```c
+{
+  ID 1
+  Text One
+}
+```
+
+(DB/RecordExample/Two.txt)
+```c
+{
+  ID 2
+  Text Two
+}
+```
+
+
+
